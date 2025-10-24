@@ -3,8 +3,80 @@
 <head>
     <meta charset="UTF-8">
     <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    
+    <div class="container">
+        <div class="sidebar">
+            <div class="sidebar-logo">
+                Dashboard
+            </div>
+            <div class="sidebar-menu">
+                <ul class="list">
+                    <li class="list-items">Home</li>
+                    <li class="list-items">Profile</li>
+                    <li class="list-items">Messages</li>
+                    <li class="list-items">History</li>
+                    <li class="list-items">Tasks</li>
+                    <li class="list-items">Communities</li>
+                </ul>
+            </div>
+            <div class="sidebar-secondary-menu">
+                <ul class="list">
+                    <li class="list-items">Settings</li>
+                    <li class="list-items">Support</li>
+                    <li class="list-items">Privacy</li>
+                </ul>
+            </div>
+        </div>
+        <div class="header">
+            <div class="header-top-half">
+                <div class="left-half">
+                    <form action="">
+                        <button>search</button>
+                        <input type="search">
+                    </form>
+                </div>
+                <div class="right-half">
+                    <button class="notification">Bell</button>
+                    <img class="profile-pic" src="" alt="no pic yet">
+                    <p class="user-name">UserName</p>
+                </div>
+            </div>
+
+            <div class="header-bottom-half">
+                <div class="left-half">
+                    <img class="profile-pic" src="" alt="no pic">
+                    <p>Hi, there <br> user(@user)</p>
+                </div>
+                <div class="right-half">
+                    <button>New</button>
+                    <button>Upload</button>
+                    <button>Share</button>
+                </div>            
+            </div>
+        </div>
+        <div class="main">
+            <div class="projects">
+                <h3>Projects</h3>
+                <div class="cards">
+                    <div class="project-cards">project-card 1</div>
+                    <div class="project-cards">project-card 2</div>
+                    <div class="project-cards">project-card 3</div>
+                    <div class="project-cards">project-card 4</div>
+                    <div class="project-cards">project-card 5</div>
+                    <div class="project-cards">project-card 6</div>
+                </div>
+            </div>
+            <div class="announcements">
+                <h3>Announcements</h3>               
+                <div class="announcements-card">Announcement Card</div>
+            </div>
+            <div class="trending">
+                <h3>Trending</h3>
+                <div class="trending-card">Trending Card</div>
+            </div>
+        </div>
+    </div>    
 </body>
 </html>
