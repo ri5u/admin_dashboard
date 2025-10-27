@@ -13,12 +13,14 @@
 .sidebar{
     grid-column: 1/2;
     grid-row: 1/3;
-    display: grid;
-    /* grid-template-rows: 60px; */
-    padding-left: 50px;
-    gap: 40px;
     background-color: #1992D4;
     color: white;
+}
+
+.sidebar .side{
+    display: grid;
+    grid-template-columns: 1fr;
+    row-gap: 50px;
 }
 
 .sidebar-menu img,
@@ -34,15 +36,31 @@
     align-items: center;
 }
 
-.sidebar .sidebar-logo{
-    /* padding-top: 30px; */
-    font-size: 30px;
+.side .sidebar-logo{
+    padding-top: 30px;
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    align-items: center;
+    font-size: 25px;
+    column-gap: 10px;
+   
+}
+
+.side .sidebar-logo span{
+    justify-self: start;
+}
+.side .sidebar-logo svg{
+    padding-left: 30px;
+    width: 3.5rem;
+    height: 3.5rem;
+    fill: white;
 }
 
 .sidebar ul{
    list-style: none; 
    display: grid;
    gap: 20px;
+   padding-left: 50px;
 }
 
 .sidebar .sidebar-menu ul{
@@ -62,7 +80,7 @@
 
 .header .header-top-half{
     display: grid;
-    grid-template-columns: 3fr 2fr;
+    grid-template-columns: 4fr 2fr;
     gap: 30px;
     padding: 6px;
 }
@@ -78,7 +96,6 @@
     height: 1.4rem;
     justify-self: end;
     align-self: center;
-
 }
 
 .header-top-half input[type="search"]{
@@ -130,12 +147,6 @@
     display: grid;
     grid-template-columns: 1fr 4fr;
 }
-
-.header .header-bottom-half .right-half{
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-}
-
 .header-bottom-half .left-half .profile-pic{
     width: 3em;
     height: 3em;
@@ -152,20 +163,31 @@
     justify-self: start;
     align-self: center;
 }
+.header .header-bottom-half .right-half{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+
+
 .header-bottom-half .right-half a{
     appearance: none;
     border: none;
     background-color: #1992D4;
-
     padding: 7px 28px;
     border-radius: 50px;
     place-self: center;
+    color: white;
+    font-weight: bold;
 }
+
 .main{
-    margin: 30px;
     display: grid;
     grid-template-columns: 3fr 1fr;
     grid-template-rows: 1fr 1fr;
+    padding: 20px;
+    background-color: #bec6d1;
+    column-gap: 20px;
 }
 
 .main .projects{
@@ -177,35 +199,87 @@
 .main .projects .cards{
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    column-gap: 30px;
+    row-gap: 30px;
+}
+
+.project-cards{
+    /* width: 100%; */
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 4fr 1fr;
+    padding: 20px;
+    border-left: 10px solid #F0B429;
+    border-radius: 10px;
+    background-color: #e8eef7;
+    box-shadow: 1px 2px 2px 2px rgba(0, 0, 0, 0.2);
+}
+
+.project-cards .project-description{
+    overflow-wrap: break-all;
+}
+
+.project-cards .project-card-icons{
+    width: 50%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);    
+    gap: 5;
+    justify-self: end;
+    align-self: center;
+}
+
+.project-cards .project-card-icons img{
+    width: 1.5rem;
+    height: 1.4rem;
+    justify-self: end;
+    align-self: center;
+
 }
 
 .announcements .cards{
-    border: 2px solid gray;
     display: grid;
     grid-template-columns: 1fr;
-    padding: 5px 2px;
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: #e8eef7;
+    border-radius: 10px;
 }
 
 .announcements-card{
     place-self: center;
+    padding: 10px 0;
+}
+
+.announcements-card p{
+    font-size: .8rem;
 }
 
 .announcements-card:not(:last-child){
     border-bottom: 1px solid gray;
 }
 
-
 .trending .cards{
-    border: 2px solid gray;
     display: grid;
     grid-template-columns: 1fr;
-    padding: 5px 2px;
+    padding: 5px 20px;
+    background-color: #e8eef7;
+    border-radius: 10px;
 }
 
 .trending-card{
     place-self: center;
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    padding: 10px;
+    column-gap: 10px;
 }
 
-.trending-card:not(:last-child){
-    border-bottom: 1px solid gray;
+.trending-card .profile-pic{
+    width: 2em;
+    height: 2em;
+    place-self: center;
+    padding: 7px 8px;
+    border-radius: 40px;
+    background-color: #F9CB15;
 }
+
