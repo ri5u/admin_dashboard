@@ -17,6 +17,21 @@
     /* grid-template-rows: 60px; */
     padding-left: 50px;
     gap: 40px;
+    background-color: #1992D4;
+    color: white;
+}
+
+.sidebar-menu img,
+.sidebar-secondary-menu img{
+    width: 1.2rem;
+    height: 1.5rem;
+}
+
+.sidebar-menu li,
+.sidebar-secondary-menu li{
+    display: grid;
+    grid-template-columns: 1fr 6fr;
+    align-items: center;
 }
 
 .sidebar .sidebar-logo{
@@ -41,31 +56,79 @@
 .header{
     display: grid;
     grid-template-rows: repeat(2, 1fr);
+    box-shadow: 1px 1px 1px;
+    
 }
 
 .header .header-top-half{
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 3fr 2fr;
+    gap: 30px;
+    padding: 6px;
 }
 
 .header .header-top-half .left-half{
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr 8fr;
+    gap: 10px;
+}
+
+.header-top-half .left-half .search-icon{
+    width: 1.5rem;
+    height: 1.4rem;
+    justify-self: end;
+    align-self: center;
+
+}
+
+.header-top-half input[type="search"]{
+    align-self: center;
+    border: none;
+    max-width: 80%;
+    background-color: #bec6d1;
+    border-radius: 20px;
+    height: 1.6rem;
 }
 
 .header .header-top-half .right-half{
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr 3fr;
+}
+
+.header-top-half .right-half .notifications{
+    width: 1.5rem;
+    height: 1.4rem;
+    justify-self: end;
+    align-self: center;
+
+}
+
+.header-top-half .right-half .profile-pic{
+    width: 2em;
+    height: 2em;
+    place-self: center;
+    padding: 7px 8px;
+    border-radius: 40px;
+    background-color: #F9CB15;
+}
+
+.header-top-half .right-half .user-name{
+    font-size: 1rem;
+    font-weight: bold;
+    justify-self: start;
+    align-self: center;
 }
 
 .header .header-bottom-half{
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 3fr 2fr;
+    padding-top: 8px;
+    padding-bottom: 16px;
 }
 
 .header .header-bottom-half .left-half{
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr 4fr;
 }
 
 .header .header-bottom-half .right-half{
@@ -73,6 +136,31 @@
     grid-template-columns: 1fr 1fr 1fr;
 }
 
+.header-bottom-half .left-half .profile-pic{
+    width: 3em;
+    height: 3em;
+    place-self: center;
+    padding: 8px 11px;
+    border-radius: 50px;
+    background-color: #F9CB15;
+
+}
+
+.header-bottom-half .left-half .user-name{
+    font-size: 1rem;
+    font-weight: bold;
+    justify-self: start;
+    align-self: center;
+}
+.header-bottom-half .right-half a{
+    appearance: none;
+    border: none;
+    background-color: #1992D4;
+
+    padding: 7px 28px;
+    border-radius: 50px;
+    place-self: center;
+}
 .main{
     margin: 30px;
     display: grid;
@@ -91,3 +179,33 @@
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
 }
 
+.announcements .cards{
+    border: 2px solid gray;
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: 5px 2px;
+}
+
+.announcements-card{
+    place-self: center;
+}
+
+.announcements-card:not(:last-child){
+    border-bottom: 1px solid gray;
+}
+
+
+.trending .cards{
+    border: 2px solid gray;
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: 5px 2px;
+}
+
+.trending-card{
+    place-self: center;
+}
+
+.trending-card:not(:last-child){
+    border-bottom: 1px solid gray;
+}

@@ -13,46 +13,44 @@
             </div>
             <div class="sidebar-menu">
                 <ul class="list">
-                    <li class="list-items">Home</li>
-                    <li class="list-items">Profile</li>
-                    <li class="list-items">Messages</li>
-                    <li class="list-items">History</li>
-                    <li class="list-items">Tasks</li>
-                    <li class="list-items">Communities</li>
+                    <li class="list-items"><img src="./icons/home.svg">Home</li>
+                    <li class="list-items"><img src="./icons/profile.svg">Profile</li>
+                    <li class="list-items"><img src="./icons/messages.svg">Messages</li>
+                    <li class="list-items"><img src="./icons/history.svg">History</li>
+                    <li class="list-items"><img src="./icons/tasks.svg">Tasks</li>
+                    <li class="list-items"><img src="./icons/communities.svg">Communities</li>
                 </ul>
             </div>
             <div class="sidebar-secondary-menu">
                 <ul class="list">
-                    <li class="list-items">Settings</li>
-                    <li class="list-items">Support</li>
-                    <li class="list-items">Privacy</li>
+                    <li class="list-items"><img src="./icons/settings.svg">Settings</li>
+                    <li class="list-items"><img src="./icons/support.svg">Support</li>
+                    <li class="list-items"><img src="./icons/privacy.svg">Privacy</li>
                 </ul>
             </div>
         </div>
         <div class="header">
             <div class="header-top-half">
-                <div class="left-half">
-                    <form action="">
-                        <button>search</button>
-                        <input type="search">
-                    </form>
-                </div>
+                <form class="left-half" action="">
+                    <img src="./icons/search.svg" class="search-icon">
+                    <input id="search" type="search">
+                </form>
                 <div class="right-half">
-                    <button class="notification">Bell</button>
-                    <img class="profile-pic" src="" alt="no pic yet">
-                    <p class="user-name">UserName</p>
+                    <img class="notifications" src="./icons/notification.svg">
+                    <img class="profile-pic" src="./profile/header-profile-pic.png" alt="chikuwa">
+                    <p class="user-name">Morgan Oakley</p>
                 </div>
             </div>
 
             <div class="header-bottom-half">
                 <div class="left-half">
-                    <img class="profile-pic" src="" alt="no pic">
-                    <p>Hi, there <br> user(@user)</p>
+                    <img class="profile-pic" src="./profile/header-profile-pic.png" alt="no pic">
+                    <p class="user-name">Hi there, <br> Morgan Okaley(@morgan)</p>
                 </div>
                 <div class="right-half">
-                    <button>New</button>
-                    <button>Upload</button>
-                    <button>Share</button>
+                    <a>New</a>
+                    <a>Upload</a>
+                    <a>Share</a>
                 </div>            
             </div>
         </div>
@@ -70,11 +68,20 @@
             </div>
             <div class="announcements">
                 <h3>Announcements</h3>               
-                <div class="announcements-card">Announcement Card</div>
+                <div class="cards">
+                    <div class="announcements-card">Announcement Card 1</div>
+                    <div class="announcements-card">Announcement Card 2</div>
+                    <div class="announcements-card">Announcement Card 3</div>
+                </div>
             </div>
             <div class="trending">
                 <h3>Trending</h3>
-                <div class="trending-card">Trending Card</div>
+
+                <div class="cards">
+                    <div class="trending-card">Trending Card 1</div>
+                    <div class="trending-card">Trending Card 2</div>
+                    <div class="trending-card">Trending Card 3</div>
+                </div>
             </div>
         </div>
     </div>    
